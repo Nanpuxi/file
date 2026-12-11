@@ -1,0 +1,9 @@
+cd netlify-file-vault
+cat > .gitignore <<'EOF'
+node_modules
+dist
+.netlify
+.env
+.env.*
+.DS_Store
+EOF

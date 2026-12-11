@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>File Vault · Netlify Blobs</title>
+    <style>
+      :root { --bg: #0e1117; --card: #1a1f2b; --line: #2a3142; --fg: #e6edf3; --muted: #8b95a7; --accent: #4d8dff; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--fg); }
+      a { color: var(--accent); }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 80px; }
+      header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+      h1 { font-size: 20px; margin: 0; }
+      .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
+      input, button { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid var(--line); background: #12161f; color: var(--fg); }
+      button { cursor: pointer; border-color: #34405a; }
+      button.primary { background: var(--accent); border-color: var(--accent); color: #06101f; font-weight: 600; }
+      button.danger { color: #ff8a8a; border-color: #4a2730; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); font-size: 14px; vertical-align: middle; }
+      th { color: var(--muted); font-weight: 500; }
+      .muted { color: var(--muted); }
+      .tag { display: inline-block; padding: 1px 7px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; margin-right: 4px; }
+      .row-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+      .breadcrumb a { cursor: pointer; }
+      .drop { border: 1.5px dashed var(--line); border-radius: 10px; padding: 22px; text-align: center; color: var(--muted); }
+      .drop.drag { border-color: var(--accent); color: var(--fg); }
+      .preview img, .preview video { max-width: 100%; max-height: 60vh; border-radius: 8px; }
+      .preview iframe { width: 100%; height: 60vh; border: 0; border-radius: 8px; background: #fff; }
+      .toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+      .error { color: #ff8a8a; font-size: 13px; margin-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

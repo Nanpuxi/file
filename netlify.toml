@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# 手动把大文件上传路径也交给 function（默认 body 限制足够 Blobs 的 5GB 上限之外的场景）
+[functions."files"]
+  # Netlify Functions 默认请求体上限较大；超大文件建议走分块，本示例演示单请求上传
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
